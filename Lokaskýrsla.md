@@ -1,5 +1,7 @@
 # DODGE OBSTACLE
 
+## PASSA ZOOM Á BROWSERINUM - Leikurinn: https://kyplerespiritu.github.io/app.html
+
 ### **Höfundur**
 > Kypler Lloyd Espiritu
 
