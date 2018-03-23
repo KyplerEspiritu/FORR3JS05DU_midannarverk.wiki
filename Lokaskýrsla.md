@@ -11,8 +11,7 @@
 * https://screencast-o-matic.com/watch/cFe0DUD4xM
 
 ### **Heimildir, tilgreina ,,tutorial” og APIs**
-> Ég notaði ekki Phaser
-> Hér eru 2 youtube myndbönd sem ég notaði til að hjálpa mér:
+> Ég notaði ekki Phaser heldur bjó ég til leik sjálfur en ég notaði samt hjálpargögn eins og myndbönd inná Youtube. Hér eru 2 Youtube myndbönd sem ég notaði til að hjálpa mér:
 * https://www.youtube.com/watch?v=rqEJ7WiLWdo - Myndbandið hjálpaði mér með Collision Detection og hindranir sem niður
 * https://www.youtube.com/watch?v=L07i4g-zhDA - Myndbandið hjálpaði mér með hindranir
 
