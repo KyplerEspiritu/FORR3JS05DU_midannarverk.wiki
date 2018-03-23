@@ -4,6 +4,10 @@
 ### **Lýsing tölvuleiks og spilun (t.d. stjórnun)**
 > Leikurinn er þannig að notandinn stjórnar litlum gulum kassa. Guli kassin getur ekki farið upp né niður heldur getur hann bara farið til hægri eða vinstri. Það eru bláar hindranir að koma niður en það eru samt 'op' á milli hindranir sco kassin kemst fram hjá þeim. Ef kassinn snertir hindranir stoppar leikurinn og þú tapar. **Notandinn stjórnar kassanum með músinni**. Ef músinn fer til hægri þá fer kassinn til hægri og ef músinn fer til vinstri fer kassinn til vinstri.
 
+### **Skjámyndbandsupptaka af tölvuleikjaspilun**
+> Myndband af leiknum:
+* https://screencast-o-matic.com/watch/cFe0DUD4xM
+
 ### **Heimildir, tilgreina ,,tutorial” og APIs**
 > Hér eru 2 youtube myndbönd sem ég notaði til að hjálpa mér:
 * https://www.youtube.com/watch?v=rqEJ7WiLWdo - Myndbandið hjálpaði mér með Collision Detection og hindranir sem niður
